@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-06 16:00+0300\n"
-"PO-Revision-Date: 2026-09-06 16:00+0300\n"
+"POT-Creation-Date: 2026-11-28 22:00+0300\n"
+"PO-Revision-Date: 2026-11-28 22:00+0300\n"
 "Last-Translator:\n"
 "Language-Team:\n"
 "Language: ru\n"
@@ -5579,6 +5579,10 @@ msgstr "Одна или несколько политик создания па�
 msgid "One or more auto-saved documents were found."
 msgstr "Были найдены один или несколько автоматически сохранённых документов."
 
+#. Resource IDs: (3317)
+msgid "One or more of the filters stored in this database could not be read, and will not be available. They may have been created by a newer version of Password Safe.\n\nKeep them in the database for use with that version?\nIf you choose No, they will be removed the next time the database is saved."
+msgstr "Не удалось прочитать один или несколько сохранённых фильтров. Они будут недоступны.\n\nВыберите «Да», если фильтры были созданы в более новой версии Password Safe, и вы желаете их сохранить.\nИначе они будут удалены при сохранении контейнера."
+
 #. Resource IDs: (5732)
 msgid "One or more preferences have been changed. Are you sure you wish to cancel?"
 msgstr "Один или несколько параметров были изменены. Отклонить изменения?"
@@ -7555,10 +7559,6 @@ msgstr "Считать поля, содержащие только пробел�
 #. Resource IDs: (1013)
 msgid "Tree1"
 msgstr "Tree1"
-
-#. Resource IDs: (3317)
-msgid "Trouble reading stored filters (version mismatch?). Filters will be unusable."
-msgstr "Проблемы при чтении сохранённых фильтров (неверная версия?). Фильтры будут недоступны."
 
 #. Resource IDs: (3246)
 #, c-format
