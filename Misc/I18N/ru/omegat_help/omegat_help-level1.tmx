@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE tmx SYSTEM "tmx11.dtd">
 <tmx version="1.1">
-  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.0.1_0_42ef0143" segtype="sentence" srclang="en-US"/>
+  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.1.1_0_9a3f59119" segtype="sentence" srclang="en-US"/>
   <body>
 <!-- Default translations -->
     <tu>
@@ -4866,9 +4866,9 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>B", then one can specify an alias to the latter by "[Dept.</seg>
+        <seg>B", then one can specify an alias to the former by "[Dept.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T161116Z">
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151425Z" creationid="pm_kan" creationdate="20261129T151425Z">
         <seg>B», тогда первый определяется сочетанием «[Отдел</seg>
       </tuv>
     </tu>
@@ -9707,6 +9707,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>If the alias has no key of its own, it continues to use its base's.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151357Z" creationid="pm_kan" creationdate="20261129T151357Z">
+        <seg>Если в псевдониме ключ не указан, будет использовано значение из исходного элемента.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>If the alias is then reverted back to a normal entry at a later date, this password history will again become active and be updated if its password is changed.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20161128T165943Z" creationid="pm_kan" creationdate="20161128T165943Z">
@@ -10947,10 +10955,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>It can currently be found at http://www.microsoft.com/downloads.</seg>
+        <seg>It can currently be found at https://www.microsoft.com/downloads.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185115Z">
-        <seg>Утилиту можно загрузить с http://www.microsoft.com/downloads.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151545Z" creationid="pm_kan" creationdate="20261129T151545Z">
+        <seg>Утилиту можно загрузить с https://www.microsoft.com/downloads.</seg>
       </tuv>
     </tu>
     <tu>
@@ -10987,10 +10995,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>It is in the form "LL" or "LL_CC", where LL = ISO 639-1 two-character Language code e.g. EN, FR, DE, HE... see http://www.loc.gov/standards/iso639-2/ and CC = ISO 3166-1 two-character Country code e.g. US, GB, FR, CA... see  http://www.iso.org/iso/en/prods-services/iso3166ma/index.html</seg>
+        <seg>It is in the form "LL" or "LL_CC", where LL = ISO 639-1 two-character Language code e.g. EN, FR, DE, HE... see https://www.loc.gov/standards/iso639-2/ and CC = ISO 3166-1 two-character Country code e.g. US, GB, FR, CA... see  https://www.iso.org/iso-3166-country-codes.html</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20161105T152621Z" creationid="pm_kan" creationdate="20161105T152621Z">
-        <seg>Имеет вид «LL» или «LL_CC», где LL — двухсимвольный код языка по ISO 639-1, например, «EN», «FR», «DE», «RU», ... (см. http://www.loc.gov/standards/iso639-2/), а CC — двухсимвольный  код страны по ISO 3166-1, например, «US», «GB», «FR», «CA», ... (см. http://www.iso.org/iso/en/prods-services/iso3166ma/index.html)</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151824Z" creationid="pm_kan" creationdate="20261129T151824Z">
+        <seg>Имеет вид «LL» или «LL_CC», где LL — двухсимвольный код языка по ISO 639-1, например, «EN», «FR», «DE», «RU», ... (см. https://www.loc.gov/standards/iso639-2/), а CC — двухсимвольный  код страны по ISO 3166-1, например, «US», «GB», «FR», «CA», ... (см. https://www.iso.org/iso-3166-country-codes.html)</seg>
       </tuv>
     </tu>
     <tu>
@@ -14804,10 +14812,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>See  http://www.altova.com/altovaxml.html.</seg>
+        <seg>See  https://www.altova.com/altovaxml.html.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185417Z">
-        <seg>См.  http://www.altova.com/altovaxml.html.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151604Z" creationid="pm_kan" creationdate="20261129T151604Z">
+        <seg>См. https://www.altova.com/altovaxml.html.</seg>
       </tuv>
     </tu>
     <tu>
@@ -14844,10 +14852,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>See http://saxon.sourceforge.net/.</seg>
+        <seg>See https://saxon.sourceforge.net/.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185455Z">
-        <seg>См. http://saxon.sourceforge.net/.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151617Z" creationid="pm_kan" creationdate="20261129T151617Z">
+        <seg>См. https://saxon.sourceforge.net/.</seg>
       </tuv>
     </tu>
     <tu>
@@ -14876,10 +14884,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>See http://kernowforsaxon.sourceforge.net/.</seg>
+        <seg>See https://kernowforsaxon.sourceforge.net/.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185525Z">
-        <seg>См. http://kernowforsaxon.sourceforge.net/.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151624Z" creationid="pm_kan" creationdate="20261129T151624Z">
+        <seg>См. https://kernowforsaxon.sourceforge.net/.</seg>
       </tuv>
     </tu>
     <tu>
@@ -16549,6 +16557,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The Two Factor Authentication (TOTP) key is a special case: if an alias has its own key configured, it is used instead of the base's, allowing the same credentials to be used with different authenticators on different systems.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151307Z" creationid="pm_kan" creationdate="20261129T151307Z">
+        <seg>Для ключа двухфакторной аутентификации сделано исключение: если для псевдонима настроено своё значение ключа, оно будет использовано вместо значения из исходного элемента. Это позволяет использовать общие учётные данные с разными аутентификаторами.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The W3C standard for XML date/time fields is:</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T202932Z">
@@ -16557,10 +16573,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>The XSLT files conform to V1.0 of XSLT as described in  http://www.w3.org/TR/xslt and have been tested with XML files created by KeePass V1.19b and KeePass V2.15.</seg>
+        <seg>The XSLT files conform to V1.0 of XSLT as described in  https://www.w3.org/TR/xslt and have been tested with XML files created by KeePass V1.19b and KeePass V2.15.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T184050Z">
-        <seg>XSLT-файлы соответствуют стандарту XSLT V1.0, описанному на  http://www.w3.org/TR/xslt, и были проверены на файлах, созданных с помощью KeePass V1.19b и KeePass V2.15.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151529Z" creationid="pm_kan" creationdate="20261129T151529Z">
+        <seg>XSLT-файлы соответствуют стандарту XSLT V1.0, описанному на https://www.w3.org/TR/xslt, и были проверены на файлах, созданных с помощью KeePass V1.19b и KeePass V2.15.</seg>
       </tuv>
     </tu>
     <tu>
@@ -16965,18 +16981,18 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>The following KeePass V2 Auto-type special codes (see http://keepass.info/help/base/autotype.html) are translated as follows.</seg>
+        <seg>The following KeePass V2 Auto-type special codes (see https://keepass.info/help/base/autotype.html) are translated as follows.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T195937Z">
-        <seg>Ниже описаны преобразования кодов автонабора KeePass V2 (см. http://keepass.info/help/base/autotype.html) в коды Password Safe.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151645Z" creationid="pm_kan" creationdate="20261129T151645Z">
+        <seg>Ниже описаны преобразования кодов автонабора KeePass V2 (см. https://keepass.info/help/base/autotype.html) в коды Password Safe.</seg>
       </tuv>
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>The following KeePass V2 Placeholders (see http://keepass.info/help/base/placeholders.html) are translated as follows.</seg>
+        <seg>The following KeePass V2 Placeholders (see https://keepass.info/help/base/placeholders.html) are translated as follows.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T200737Z">
-        <seg>Ниже описаны ключевые последовательности подстановок KeePass V2 (см. http://keepass.info/help/base/placeholders.html) в коды Password Safe.</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151714Z" creationid="pm_kan" creationdate="20261129T151714Z">
+        <seg>Ниже описаны ключевые последовательности подстановок KeePass V2 (см. https://keepass.info/help/base/placeholders.html) в коды Password Safe.</seg>
       </tuv>
     </tu>
     <tu>
@@ -17285,9 +17301,9 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>The latest program updates, documentation, and news can be located at http://pwsafe.org.</seg>
+        <seg>The latest program updates, documentation, and news can be located at https://pwsafe.org.</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T115052Z" creationid="pm_kan" creationdate="20260322T115052Z">
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150557Z" creationid="pm_kan" creationdate="20261129T150557Z">
         <seg>Последние обновления, документация и новости расположены на сайте https://pwsafe.org.</seg>
       </tuv>
     </tu>
@@ -22552,126 +22568,6 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>http://keepass.info/help/base/autotype.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T195841Z">
-        <seg>http://keepass.info/help/base/autotype.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://keepass.info/help/base/placeholders.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T200508Z">
-        <seg>http://keepass.info/help/base/placeholders.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://kernowforsaxon.sourceforge.net/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185426Z">
-        <seg>http://kernowforsaxon.sourceforge.net/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://saxon.sourceforge.net/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185425Z">
-        <seg>http://saxon.sourceforge.net/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.altova.com/altovaxml.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T185356Z">
-        <seg>http://www.altova.com/altovaxml.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.chiark.greenend.org.uk/%7Esgtatham/putty/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T185015Z">
-        <seg>http://www.chiark.greenend.org.uk/%7Esgtatham/putty/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.iso.org/iso/en/prods-services/iso3166ma/index.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110621T194851Z">
-        <seg>http://www.iso.org/iso/en/prods-services/iso3166ma/index.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.loc.gov/standards/iso639-2/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110621T194849Z">
-        <seg>http://www.loc.gov/standards/iso639-2/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.microsoft.com/downloads/en/details.aspx?familyid=2fb55371-c94e-4373-b0e9-db4816552e41&amp;displaylang=en</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T184826Z">
-        <seg>http://www.microsoft.com/downloads/en/details.aspx?familyid=2fb55371-c94e-4373-b0e9-db4816552e41&amp;displaylang=en</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.opensource.org/licenses/mit-license.html</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T184429Z">
-        <seg>http://www.opensource.org/licenses/mit-license.html</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.pugixml.org</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T184251Z">
-        <seg>http://www.pugixml.org</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.w3.org/TR/xslt</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110620T183817Z">
-        <seg>http://www.w3.org/TR/xslt</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.yubico.com/</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T105051Z" creationid="pm_kan" creationdate="20140113T105051Z">
-        <seg>http://www.yubico.com/</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.yubico.com/o.php?refid=87&amp;rno=1465477058</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T110052Z" creationid="pm_kan" creationdate="20140113T110052Z">
-        <seg>http://www.yubico.com/o.php?refid=87&amp;rno=1465477058</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>http://www.yubico.com/yubikey</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T105048Z" creationid="pm_kan" creationdate="20140113T105048Z">
-        <seg>http://www.yubico.com/yubikey</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
         <seg>https://github.com</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T123131Z" creationid="pm_kan" creationdate="20260322T123131Z">
@@ -22688,6 +22584,30 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>https://keepass.info/help/base/autotype.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151630Z" creationid="pm_kan" creationdate="20261129T151630Z">
+        <seg>https://keepass.info/help/base/autotype.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://keepass.info/help/base/placeholders.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151648Z" creationid="pm_kan" creationdate="20261129T151648Z">
+        <seg>https://keepass.info/help/base/placeholders.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://kernowforsaxon.sourceforge.net/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151610Z" creationid="pm_kan" creationdate="20261129T151610Z">
+        <seg>https://kernowforsaxon.sourceforge.net/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>https://pwsafe.org</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110207T182744Z">
@@ -22700,6 +22620,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110209T181915Z">
         <seg>https://pwsafe.org/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://saxon.sourceforge.net/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151607Z" creationid="pm_kan" creationdate="20261129T151607Z">
+        <seg>https://saxon.sourceforge.net/</seg>
       </tuv>
     </tu>
     <tu>
@@ -22744,10 +22672,34 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>https://www.altova.com/altovaxml.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151551Z" creationid="pm_kan" creationdate="20261129T151551Z">
+        <seg>https://www.altova.com/altovaxml.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.chiark.greenend.org.uk/%7Esgtatham/putty/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150526Z" creationid="pm_kan" creationdate="20261129T150526Z">
+        <seg>https://www.chiark.greenend.org.uk/%7Esgtatham/putty/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>https://www.dropbox.com/home</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20111002T143615Z">
         <seg>https://www.dropbox.com/home</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.iso.org/iso-3166-country-codes.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151728Z" creationid="pm_kan" creationdate="20261129T151728Z">
+        <seg>https://www.iso.org/iso-3166-country-codes.html</seg>
       </tuv>
     </tu>
     <tu>
@@ -22760,6 +22712,22 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>https://www.loc.gov/standards/iso639-2/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151725Z" creationid="pm_kan" creationdate="20261129T151725Z">
+        <seg>https://www.loc.gov/standards/iso639-2/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.microsoft.com/downloads/en/details.aspx?familyid=2fb55371-c94e-4373-b0e9-db4816552e41&amp;displaylang=en</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151535Z" creationid="pm_kan" creationdate="20261129T151535Z">
+        <seg>https://www.microsoft.com/downloads/en/details.aspx?familyid=2fb55371-c94e-4373-b0e9-db4816552e41&amp;displaylang=en</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>https://www.opensource.org</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20260322T115056Z" creationid="pm_kan" creationdate="20260322T115056Z">
@@ -22768,10 +22736,26 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>https://www.opensource.org/licenses/mit-license.html</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151442Z" creationid="pm_kan" creationdate="20261129T151442Z">
+        <seg>https://www.opensource.org/licenses/mit-license.html</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>https://www.pngrepo.com</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T130045Z" creationid="pm_kan" creationdate="20200823T130045Z">
         <seg>https://www.pngrepo.com</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.pugixml.org</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151439Z" creationid="pm_kan" creationdate="20261129T151439Z">
+        <seg>https://www.pugixml.org</seg>
       </tuv>
     </tu>
     <tu>
@@ -22796,6 +22780,38 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20111002T143617Z">
         <seg>https://www.sugarsync.com/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.w3.org/TR/xslt</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T151451Z" creationid="pm_kan" creationdate="20261129T151451Z">
+        <seg>https://www.w3.org/TR/xslt</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.yubico.com/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150606Z" creationid="pm_kan" creationdate="20261129T150606Z">
+        <seg>https://www.yubico.com/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.yubico.com/store/</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150608Z" creationid="pm_kan" creationdate="20261129T150608Z">
+        <seg>https://www.yubico.com/store/</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>https://www.yubico.com/yubikey</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150603Z" creationid="pm_kan" creationdate="20261129T150603Z">
+        <seg>https://www.yubico.com/yubikey</seg>
       </tuv>
     </tu>
     <tu>
@@ -22968,10 +22984,10 @@
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>images/clogo.jpg</seg>
+        <seg>images/clogo.png</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T215755Z">
-        <seg>images/clogo.jpg</seg>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T150535Z" creationid="pm_kan" creationdate="20261129T150535Z">
+        <seg>images/clogo.png</seg>
       </tuv>
     </tu>
     <tu>
@@ -24941,6 +24957,28 @@
         <seg>Synchronize</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20120808T180616Z">
+        <seg>Синхронизация</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="file">pwsafe.hhk</prop>
+      <prop type="prev">File Menu</prop>
+      <prop type="next">File Menu</prop>
+      <tuv lang="en-US">
+        <seg>Compare</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T133829Z" creationid="pm_kan" creationdate="20200823T133829Z">
+        <seg>Сравнение</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="file">pwsafe.hhk</prop>
+      <prop type="prev">Compare Results</prop>
+      <prop type="next">File Menu</prop>
+      <tuv lang="en-US">
+        <seg>Synchronize</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T133847Z" creationid="pm_kan" creationdate="20200823T133847Z">
         <seg>Синхронизация</seg>
       </tuv>
     </tu>
