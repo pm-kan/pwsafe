@@ -7699,6 +7699,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en-US">
+        <seg>Entries with an Expiry Date</seg>
+      </tuv>
+      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20170326T172857Z" creationid="pm_kan" creationdate="20170326T172857Z">
+        <seg>Элементы с заданной датой истечения пароля</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en-US">
         <seg>Entries with no history will save up to the above number of passwords.</seg>
       </tuv>
       <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20101104T182219Z">
@@ -7903,14 +7911,6 @@
       </tuv>
       <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20110622T140323Z">
         <seg>Фильтр для истекающих паролей</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en-US">
-        <seg>Entries with an Expiry Date</seg>
-      </tuv>
-      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20170326T172857Z" creationid="pm_kan" creationdate="20170326T172857Z">
-        <seg>Элементы с заданной датой истечения пароля</seg>
       </tuv>
     </tu>
     <tu>
@@ -20038,10 +20038,10 @@
     </tu>
     <tu>
       <tuv xml:lang="en-US">
-        <seg>To clear the search text, click on the eraser button.</seg>
+        <seg>To clear the search text, click on the magnifying glass icon with the "-" symbol.</seg>
       </tuv>
-      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20110326T123251Z">
-        <seg>Для очистки поля с искомым текстом нажмите кнопку, на которой изображён ластик.</seg>
+      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20261213T151957Z" creationid="pm_kan" creationdate="20261213T151909Z">
+        <seg>Для очистки поля с искомым текстом щёлкните по значку с «лупа со знаком -». (При использовании «классических» значков отображается «ластик».)</seg>
       </tuv>
     </tu>
     <tu>
@@ -20094,9 +20094,9 @@
     </tu>
     <tu>
       <tuv xml:lang="en-US">
-        <seg>To create a report about your searching results, press the <it pos="begin" x="0">&lt;i0&gt;</it> symbol.</seg>
+        <seg>To create a report about your searching results, press the <it pos="begin" x="0">&lt;i0&gt;</it> button.</seg>
       </tuv>
-      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20110622T161541Z">
+      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20261213T151807Z" creationid="pm_kan" creationdate="20261213T151807Z">
         <seg>Для создания отчёта о найденных элементах щёлкните по значку <it pos="begin" x="0">&lt;i0&gt;</it>.</seg>
       </tuv>
     </tu>
@@ -20230,10 +20230,10 @@
     </tu>
     <tu>
       <tuv xml:lang="en-US">
-        <seg>To perform a more advance search, such as restricting the search to a subset of entries, determine which fields to search, etc., click on the "..." icon.</seg>
+        <seg>To perform a more advanced search, such as restricting the search to a subset of entries, determine which fields to search, etc., click on the magnifying glass icon with the "+" symbol.</seg>
       </tuv>
-      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20110215T194246Z">
-        <seg>Если требуется указать дополнительные параметры поиска (ограничить подмножество элементов или выбрать отдельные поля элементов), щёлкните по значку  «...».</seg>
+      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20261213T151938Z" creationid="pm_kan" creationdate="20261213T151738Z">
+        <seg>Если требуется указать дополнительные параметры поиска (ограничить подмножество элементов или выбрать отдельные поля элементов), щёлкните по значку «лупа со знаком +». (При использовании «классических» значков отображается «...».)</seg>
       </tuv>
     </tu>
     <tu>
@@ -20366,10 +20366,10 @@
     </tu>
     <tu>
       <tuv xml:lang="en-US">
-        <seg>To toggle between case-sensitive and case-insensitive search, press on the 'AA' button, which changes to 'Aa' when the search is case-sensitive.</seg>
+        <seg>To toggle between case-sensitive and case-insensitive search, press on the 'TT' button, which changes to 'Tt' when the search is case-sensitive.</seg>
       </tuv>
-      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20110215T195521Z">
-        <seg>Для переключения между регистрозависимым и регистронезависимым поиском щёлкните по кнопке с надписью «AA». При переключении на регистрозависимый поиск надпись изменяется на «Aa». (При использовании «современных» значков на кнопке изображены буквы «TT».)</seg>
+      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20261213T151531Z" creationid="pm_kan" creationdate="20261213T151531Z">
+        <seg>Для переключения между регистрозависимым и регистронезависимым поиском щёлкните по кнопке с надписью «TT». При переключении на регистрозависимый поиск надпись изменяется на «Tt». (При использовании «классических» значков на кнопке изображены буквы «AA».)</seg>
       </tuv>
     </tu>
     <tu>
@@ -24368,10 +24368,10 @@
     </tu>
     <tu>
       <tuv xml:lang="en-US">
-        <seg>images/find_report.jpg</seg>
+        <seg>images/find_report.png</seg>
       </tuv>
-      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20140113T100903Z">
-        <seg>images/find_report.jpg</seg>
+      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20261213T151745Z" creationid="pm_kan" creationdate="20261213T151745Z">
+        <seg>images/find_report.png</seg>
       </tuv>
     </tu>
     <tu>
@@ -26261,28 +26261,6 @@
         <seg>Synchronize</seg>
       </tuv>
       <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20120808T180616Z">
-        <seg>Синхронизация</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <prop type="file">pwsafe.hhk</prop>
-      <prop type="prev">File Menu</prop>
-      <prop type="next">File Menu</prop>
-      <tuv xml:lang="en-US">
-        <seg>Compare</seg>
-      </tuv>
-      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20200823T133829Z" creationid="pm_kan" creationdate="20200823T133829Z">
-        <seg>Сравнение</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <prop type="file">pwsafe.hhk</prop>
-      <prop type="prev">Compare Results</prop>
-      <prop type="next">File Menu</prop>
-      <tuv xml:lang="en-US">
-        <seg>Synchronize</seg>
-      </tuv>
-      <tuv xml:lang="ru-RU" changeid="pm_kan" changedate="20200823T133847Z" creationid="pm_kan" creationdate="20200823T133847Z">
         <seg>Синхронизация</seg>
       </tuv>
     </tu>

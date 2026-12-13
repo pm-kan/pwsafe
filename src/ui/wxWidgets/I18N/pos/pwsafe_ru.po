@@ -62,10 +62,6 @@ msgstr "Управление политиками создания пароле�
 msgid "Options"
 msgstr "Настройки"
 
-#: src/ui/wxWidgets/PWFiltersTable.h:43
-msgid "No criteria defined"
-msgstr "Условие не указано"
-
 #: src/ui/wxWidgets/PasswordPolicyDlg.h:70
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:390
 #: src/ui/wxWidgets/PWFiltersTable.cpp:317 src/core/core_st.cpp:173
@@ -84,6 +80,10 @@ msgstr "Показать часть пароля"
 #: src/ui/wxWidgets/PropertiesDlg.h:57
 msgid "Database Properties"
 msgstr "Свойства контейнера"
+
+#: src/ui/wxWidgets/PWFiltersTable.h:43
+msgid "No criteria defined"
+msgstr "Условие не указано"
 
 # заголовок диалога смены пароля
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.h:56
@@ -144,7 +144,7 @@ msgstr "Открыть другой контейнер"
 
 #: src/ui/wxWidgets/ToolbarButtons.h:240
 #: src/ui/wxWidgets/ManagePasswordPoliciesDlg.cpp:241
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:128
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:144
 msgid "Close"
 msgstr "Закрыть"
 
@@ -501,17 +501,17 @@ msgstr "Имя настраиваемого поля не может быть п
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2057
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2435
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2490
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4139
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4152
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4163
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4145
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4158
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4169
 #: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:145
 #: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:154
 #: src/ui/wxWidgets/CryptKeyEntryDlg.cpp:170
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:130
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:137
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:212
-#: src/ui/wxWidgets/PWSafeApp.cpp:456
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:1857
+#: src/ui/wxWidgets/PWSafeApp.cpp:456
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:294
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:298
 #: src/ui/wxWidgets/SafeCombinationChangeDlg.cpp:302
@@ -924,11 +924,11 @@ msgid "Generate pronounceable passwords"
 msgstr "Создавать произносимые пароли"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1010
+#: src/ui/wxWidgets/PasswordPolicyDlg.cpp:312
 #: src/ui/wxWidgets/PWFiltersEditor.cpp:910
 #: src/ui/wxWidgets/PWFiltersTable.cpp:284
 #: src/ui/wxWidgets/PWFiltersTable.cpp:296
-#: src/ui/wxWidgets/PWFiltersTable.cpp:456
-#: src/ui/wxWidgets/PasswordPolicyDlg.cpp:312 src/core/core_st.cpp:291
+#: src/ui/wxWidgets/PWFiltersTable.cpp:456 src/core/core_st.cpp:291
 msgid "Or"
 msgstr "Или"
 
@@ -1060,7 +1060,7 @@ msgid "Failed to open file."
 msgstr "Не удалось открыть файл."
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1427
-msgid "File exceeds the allowed maximum size of 4.3GB (2^32GB)."
+msgid "File exceeds the allowed maximum size of 4.3GB (2^32 Bytes)."
 msgstr "Размер файла больше максимально разрешённых 4 ГиБ (2^32 Б)"
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:1434
@@ -1168,8 +1168,8 @@ msgstr "[Заметки скрыты. Щёлкните здесь, чтобы п
 
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2002
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2028
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3088
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4338 src/core/core_st.cpp:90
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3094
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4344 src/core/core_st.cpp:90
 msgid "Default Policy"
 msgstr "Политика по умолчанию"
 
@@ -1189,7 +1189,7 @@ msgstr ""
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2169
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2190
 #: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2193
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4446
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4452
 #: src/ui/wxWidgets/PropertiesDlg.cpp:485
 #: src/ui/wxWidgets/SafeCombinationEntryDlg.cpp:395 src/core/core_st.cpp:327
 msgid "Warning"
@@ -1278,58 +1278,58 @@ msgstr ""
 msgid "Duplicate entry"
 msgstr "Дубликат элемента"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2648
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2654
 msgid "Authentication code requires secret key in Additional tab."
 msgstr ""
 "Для использования кодов двухфакторной аутентификации нужно указать секретный"
 " ключ на вкладке «Дополнительно»."
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2691
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3144
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:2697
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3150
 msgid "Alias Password Error"
 msgstr "Ошибка в параметрах псевдонима"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3627
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3633
 msgid "&Show"
 msgstr "По&казать"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3627
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:3633
 msgid "&Hide"
 msgstr "С&крыть"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4138
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4144
 msgid "Total Length of policy too small"
 msgstr "Общая длина меньше суммы количеств разных классов символов"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4151
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4157
 msgid "With password length at least one of the flags has to be set"
 msgstr ""
 "При указанной длине пароля должен быть выбран хотя бы один класс символов"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4162
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4168
 msgid "HexDigits implies no easyvision or pronounceable to be set"
 msgstr ""
 "Параметр «шестнадцатеричные цифры» несовместим с «удобочитаемые» и "
 "«произносимые»"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4244
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4250
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:719
 msgid "\"Easy-to-read\" and \"pronounceable\" cannot be both selected."
 msgstr "Параметры «удобочитаемые» и «произносимые» несовместимы"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4245
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4272
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4251
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4278
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:701
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:720
 msgid "Unsupported selection"
 msgstr "Неподдерживаемая комбинация"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4271
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4277
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:700
 msgid "\"Pronounceable\" and \"easy-to-read\" cannot be both selected."
 msgstr "Параметры «произносимые» и «удобочитаемые» несовместимы"
 
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4446
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4452
 #: src/ui/wxWidgets/PropertiesDlg.cpp:485
 msgid ""
 "One or more values have been changed.\n"
@@ -1339,7 +1339,7 @@ msgstr ""
 "Отклонить изменения?"
 
 # Кнопка в диалоге discard + cancel
-#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4449
+#: src/ui/wxWidgets/AddEditPropSheetDlg.cpp:4455
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:95
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:596
 #: src/ui/wxWidgets/PropertiesDlg.cpp:488
@@ -1690,8 +1690,8 @@ msgid "Master Password:"
 msgstr "Пароль:"
 
 #: src/ui/wxWidgets/DbSelectionPanel.cpp:100
-#: src/ui/wxWidgets/YubiCfgDlg.cpp:359 src/ui/wxWidgets/YubiMixin.cpp:66
-#: src/ui/wxWidgets/wxUtilities.cpp:255
+#: src/ui/wxWidgets/wxUtilities.cpp:255 src/ui/wxWidgets/YubiCfgDlg.cpp:359
+#: src/ui/wxWidgets/YubiMixin.cpp:257
 msgid "Insert YubiKey"
 msgstr "Вставьте ваш YubiKey"
 
@@ -2879,7 +2879,7 @@ msgid "Merge Complete"
 msgstr "Слияние завершено"
 
 #: src/ui/wxWidgets/MenuFileHandlers.cpp:1401
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3444
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3450
 msgid "Can't close database. There are unsaved changes in opened dialogs."
 msgstr ""
 "Невозможно закрыть контейнер. В открытых диалогах есть несохранённые "
@@ -3017,12 +3017,12 @@ msgstr "Файл «%ls» не может быть открыт для чтени
 
 #: src/ui/wxWidgets/MenuViewHandlers.cpp:499
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:702
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2539
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2545
 msgid "&Apply current"
 msgstr "&Применить текущий"
 
 #: src/ui/wxWidgets/MenuViewHandlers.cpp:503
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2536
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2542
 msgid "&Clear current"
 msgstr "&Очистить текущий"
 
@@ -3501,361 +3501,6 @@ msgstr ""
 msgid "Number of entries that had their password history removed was %d"
 msgstr "Количество элементов для которых была удалена история паролей: %d"
 
-#: src/ui/wxWidgets/PWFiltersBoolDlg.cpp:71
-msgid "Display Filter Boolean Value"
-msgstr "Фильтр отображения — логическое значение"
-
-#: src/ui/wxWidgets/PWFiltersBoolDlg.cpp:219
-#: src/ui/wxWidgets/PWFiltersDCADlg.cpp:278
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:271
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:320
-#: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:266
-#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:204
-#: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:225
-#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:246
-#: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:227
-msgid "Rule"
-msgstr "Правило"
-
-#: src/ui/wxWidgets/PWFiltersDCADlg.cpp:86
-msgid "Display Filter DCA Value"
-msgstr "Фильтр отображения — действие по двойному щелчку"
-
-#: src/ui/wxWidgets/PWFiltersDCADlg.cpp:284 src/core/core_st.cpp:157
-msgid "DCA"
-msgstr "Действие по двойному щелчку"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:83
-msgid "Display Filter Date Value"
-msgstr "Фильтр отображения — дата"
-
-# В диалоге при задании времени
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:278
-msgid "Absolute"
-msgstr "Абсолютное"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:285
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:305
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:338 src/core/core_st.cpp:45
-msgid "and"
-msgstr "и"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:292
-msgid ""
-"Relative dates are in days relative to today e.g. '-1' is yesterday and '1' "
-"is tomorrow"
-msgstr ""
-"Относительные даты задаются в днях относительно текущего дня, например: «-1»"
-" - вчера, «1» — завтра"
-
-# При задании даты
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:296 src/core/core_st.cpp:306
-msgid "Relative"
-msgstr "Относительное"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:313
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:290
-#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:175
-#, c-format
-msgid "Interval [%d to %d]"
-msgstr "интервал [от %d до %d]"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:544
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:550
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:568
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:575
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:583
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:510
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:517
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:523
-msgid "Correct numeric values."
-msgstr "Укажите корректное числовое значение"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:544
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:504
-msgid "Second number must be greater than first"
-msgstr "Второе число должно быть больше первого"
-
-# Shown as-is when the user enters a value that's too large for X in "between
-# X and Y" while defining a filter.
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:550
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:510
-msgid "Maximum value for first number and 'Between' rule"
-msgstr "Максимальное значение для первого числа и правила «между»"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:558
-msgid "Please correct date values."
-msgstr "Укажите корректную дату"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:558
-msgid "Second date must be later than first"
-msgstr "Вторая дата должны быть позднее первой"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:568
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:517
-msgid "Number is set to the minimum value. 'Less than' is not allowed."
-msgstr ""
-"Установлено минимальное значение. Отношение «меньше чем» не разрешено."
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:575
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:523
-msgid "Number is set to the maximum value. 'Greater than' is not allowed."
-msgstr ""
-"Установлено максимальное значение. Отношение «больше чем» не разрешено."
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:583
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:593
-msgid "A future date is not valid for this field"
-msgstr "В данное поле нельзя вводить даты из будущего"
-
-#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:593
-msgid "Correct date values."
-msgstr "Укажите корректную дату"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:90
-msgid "Entry size"
-msgstr "Размер элемента"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:91
-msgid "Entry type"
-msgstr "Тип элемента"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:92
-msgid "Entry status"
-msgstr "Статус элемента"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:93
-msgid "Unknown fields"
-msgstr "Неопознанные поля"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:94
-msgid "Password Length"
-msgstr "Длина пароля"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:95
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:102
-msgid "Field present"
-msgstr "Поле присутствует"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:96
-msgid "Field active"
-msgstr "Поле активно"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:97
-msgid "Number stored"
-msgstr "Сохранено значений"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:98
-msgid "Maximal Number stored"
-msgstr "Максимальное кол-во сохранённых"
-
-# условие фильтра
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:99
-msgid "Change Date"
-msgstr "Дата изменения"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:100
-msgid "Previous Passwords"
-msgstr "Предыдущие пароли"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:103 src/core/core_st.cpp:296
-msgid "Password length"
-msgstr "Длина пароля"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:104
-msgid "Minimum lowercase characters"
-msgstr "Минимально кол-во строчных букв"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:105
-msgid "Minimum uppercase characters"
-msgstr "Минимальное кол-во прописных букв"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:106
-msgid "Minimum digits"
-msgstr "Минимальное кол-во цифр"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:107
-msgid "Minimum symbols"
-msgstr "Минимальное кол-во символов"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:108 src/core/core_st.cpp:294
-msgid "Easyvision characters"
-msgstr "Удобочитаемые символы"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:109 src/core/core_st.cpp:297
-msgid "Pronounceable passwords"
-msgstr "Произносимые пароли"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:110 src/core/core_st.cpp:295
-msgid "Hexadecimal characters"
-msgstr "Шестнадцатеричные цифры"
-
-# свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:114
-msgid "Date added"
-msgstr "Дата добавления"
-
-# mime-type вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:115
-#: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:272
-msgid "Media Type"
-msgstr "Тип файла"
-
-# Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:116
-msgid "File Name"
-msgstr "Имя файла"
-
-# Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:117
-msgid "File Path"
-msgstr "Путь к файлу"
-
-# Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:118
-msgid "File Creation Date"
-msgstr "Дата создания файла"
-
-# Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:119
-msgid "File Last Modified Date"
-msgstr "Дата изменения файла"
-
-# Свойства вложения
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:120
-msgid "File Last Accessed date"
-msgstr "Дата последнего доступа к файлу"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:123
-msgid "Click here to pick a field"
-msgstr "Нажмите для выбора поля"
-
-#: src/ui/wxWidgets/PWFiltersEditor.cpp:908
-#: src/ui/wxWidgets/PWFiltersTable.cpp:281
-#: src/ui/wxWidgets/PWFiltersTable.cpp:293
-#: src/ui/wxWidgets/PWFiltersTable.cpp:453 src/core/core_st.cpp:44
-msgid "And"
-msgstr "И"
-
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:93
-msgid "Display Filter Integer Value"
-msgstr "Фильтр отображения — целое число"
-
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:352
-msgid "Bytes"
-msgstr "Байт"
-
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:358
-msgid "KBytes"
-msgstr "Кб"
-
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:364
-msgid "MBytes"
-msgstr "Мб"
-
-#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:504
-msgid "Please correct numeric values."
-msgstr "Укажите корректное числовое значение"
-
-#: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:79
-msgid "Display Filter Media Types Value"
-msgstr "Фильтр отображения — вложения"
-
-#: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:280
-#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:218
-#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:260
-msgid "Case Sensitive"
-msgstr "С учётом регистра"
-
-#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:80
-msgid "Display Filter Password Value"
-msgstr "Фильтр отображения — пароль"
-
-#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:222
-msgid "expiry in day(s):"
-msgstr "истекает в течение дней:"
-
-#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:371
-msgid "Specify text."
-msgstr "Введите текст"
-
-#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:371
-msgid "Missing text for the selected rule."
-msgstr "Отсутствует текст для выбранного правила"
-
-#: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:76
-msgid "Display Filter Entry Status Value"
-msgstr "Фильтр отображения — статус элемента"
-
-#: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:231
-msgid "Status"
-msgstr "Статус"
-
-#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:78
-msgid "Display Filter String Value"
-msgstr "Фильтр отображения — строковое значение"
-
-#: src/ui/wxWidgets/PWFiltersTable.cpp:118
-msgid "And/Or"
-msgstr "И / Или"
-
-#: src/ui/wxWidgets/PWFiltersTable.cpp:120
-msgid "Field"
-msgstr "Поле"
-
-#: src/ui/wxWidgets/PWFiltersTable.cpp:122
-msgid "Criteria"
-msgstr "Условие"
-
-#: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:78
-msgid "Display Filter Entry Type Value"
-msgstr "Фильтр отображения — тип элемента"
-
-#: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:233
-msgid "Type"
-msgstr "Тип"
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:498
-msgid "Another instance of Password Safe is already running"
-msgstr "Запущен другой экземпляр Password Safe"
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:534 src/ui/wxWidgets/PWSafeApp.cpp:543
-msgid "Could not initialize help subsystem. Help will not be available."
-msgstr ""
-"Не удалось инициализировать справочную подсистему. Справка будет недоступна."
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:535 src/ui/wxWidgets/PWSafeApp.cpp:544
-msgid "Password Safe: Error initializing help"
-msgstr "Password Safe: Ошибка при инициализации справочной подсистемы"
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:536
-msgid "Don't show this warning again"
-msgstr "Больше не показывать это предупреждение"
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:611
-msgid "Unable to import \"autoload_filters.xml\""
-msgstr "Невозможно импортировать фильтры из «autoload_filters.xml»"
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:1034
-msgid "Missing help definition for page \""
-msgstr "Не найдена справка для вкладки \""
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:1035
-msgid "\" of \""
-msgstr "\" из \""
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:1040
-msgid "Missing help definition for window \""
-msgstr "Не найдена справка для окна \""
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:1050
-msgid "Please inform the developers."
-msgstr "Пожалуйста, сообщите об этом разработчикам."
-
-#: src/ui/wxWidgets/PWSafeApp.cpp:1051
-msgid "Help Undefined"
-msgstr "Справка отсутствует"
-
 #: src/ui/wxWidgets/PasswordPolicyDlg.cpp:143
 msgid "Policy Name:"
 msgstr "Имя политики:"
@@ -3986,7 +3631,7 @@ msgid "S&ynchronize..."
 msgstr "Синх&ронизировать..."
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:617
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3103
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3109
 msgid "Change R/W Mode"
 msgstr "Переключить в режим «чтение/запись» (R-W)"
 
@@ -4155,8 +3800,8 @@ msgid "&Unsaved Changes"
 msgstr "&Несохранённые изменения"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:696
-msgid "Entries with E&xpiry Dates"
-msgstr "Элементы с заданными &датами истечения пароля"
+msgid "Entries with an E&xpiry Date"
+msgstr "Элементы с заданной &датой истечения пароля"
 
 #: src/ui/wxWidgets/PasswordSafeFrame.cpp:697
 msgid "Last Find results"
@@ -4440,183 +4085,200 @@ msgstr "Ошибка при получении кода двухфакторно
 msgid "An error occurred obtaining the authentication code."
 msgstr "Ошибка при получении кода двухфакторной аутентификации."
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2231
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2237
 #, c-format
 msgid "\tAuthentication code %ls is valid for %ls seconds"
 msgstr "\tКод аутентификации %ls действителен %ls с"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2752
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2758
 msgid "Could not re-load database: "
 msgstr "Невозможно перезагрузить контейнер: "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2753
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:2759
 msgid "Error re-loading last database"
 msgstr "Ошибка при загрузке последнего контейнера"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3039
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3045
 msgid "There was an error loading the database: "
 msgstr "Ошибка при загрузке контейнера: "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3040
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3046
 msgid "Could not load database"
 msgstr "Невозможно загрузить контейнер"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3092
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3098
 msgid "Change to R/W"
 msgstr "Переключить в режим «чтение/запись» (R-W)"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3092
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3098
 msgid "Change to R-O"
 msgstr "Переключить в режим «только чтение» (R-O)"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3121
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3127
 msgid "Group copied "
 msgstr "Группа скопирована "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3124
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3130
 msgid "Title copied "
 msgstr "Заголовок скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3127
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3133
 msgid "User copied "
 msgstr "Имя пользователя скопировано "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3130
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3136
 msgid "Pswd copied "
 msgstr "Пароль скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3133
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3139
 msgid "Auth Code copied "
 msgstr "Код аутентификации скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3136
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3142
 msgid "Notes copied "
 msgstr "Заметки скопированы "
 
 # не 'ссылка', т. к. коллизия со ссылками на пароли
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3139
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3145
 msgid "URL copied "
 msgstr "URL скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3142
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3148
 msgid "Autotype copied "
 msgstr "«Автонабор» скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3145
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3151
 msgid "RunCmd copied "
 msgstr "Команда скопирована "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3148
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3154
 msgid "Email copied "
 msgstr "E-mail скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3151
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3157
 msgid "Custom field copied "
 msgstr "Значение настраиваемого поля скопировано  "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3154
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3160
 msgid "Password History copied "
 msgstr "Скопирована история паролей "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3157
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3163
 msgid "Old Pswd copied "
 msgstr "Старый пароль скопирован "
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3202
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3208
 msgid "Select Tree/List display font"
 msgstr "Выбор шрифта для дерева/списка"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3219
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3225
 msgid "Select Add/Edit display font"
 msgstr "Выбор шрифта для диалога Вставки/Редактирования"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3223
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3229
 msgid "Select Password display font"
 msgstr "Выбор шрифта для отображения паролей"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3227
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3233
 msgid "Select Notes display font"
 msgstr "Выбор шрифта для заметок"
 
-#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3231
+#: src/ui/wxWidgets/PasswordSafeFrame.cpp:3237
 msgid "Select Virtual Keyboard font"
 msgstr "Выбор шрифта для экранной клавиатуры"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:129
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:145
 msgid "Search text input field"
 msgstr "Поле ввода для поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:130
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:146
 msgid "Find Next"
 msgstr "Найти следующий"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:131
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:447
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:147
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:446
 msgid "Case Insensitive Search"
 msgstr "Поиск без учёта регистра"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:132
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:395
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:148
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:411
 msgid "Advanced Find Options"
 msgstr "Расширенные настройки поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:133
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:149
 msgid "Create report of previous Find search"
 msgstr "Создать отчёт по результатам предыдущего поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:134
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:150
 msgid "Clear Find"
 msgstr "Очистить поле поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:135
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:151
 msgid "Search status"
 msgstr "Статус поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:239
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:255
 msgid "&Find next...\tF3"
 msgstr "&Найти следующий...\tF3"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:242
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:258
 msgid "&Find previous...\tSHIFT+F3"
 msgstr "Найти &предыдущий...\tSHIFT+F3"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:432
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:431
 msgid "search"
 msgstr "поиска"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:447
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:446
 msgid "Case Sensitive Search"
 msgstr "Поиск с учётом регистра"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:509
-msgid "found"
-msgstr "найдено"
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:499
+msgid "searched"
+msgstr "были использованы при поиске"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:512
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:515
+#: src/ui/wxWidgets/SelectionCriteria.cpp:106
+msgid "All entries"
+msgstr "Все элементы"
+
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:516
+#: src/ui/wxWidgets/SelectionCriteria.cpp:117
+#: src/ui/wxWidgets/SelectionCriteria.cpp:119
+msgid " were "
+msgstr " были "
+
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:519
+#: src/ui/wxWidgets/SelectionCriteria.cpp:130
+#, c-format
+msgid "\tThe following fields were %ls"
+msgstr "\tСледующие поля были %ls"
+
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:529
 msgid "(case-sensitive)"
 msgstr "(с учётом регистра)"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:512
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:529
 msgid "(not case-sensitive)"
 msgstr "(без учёта регистра)"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:749
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:766
 msgid "Search hit bottom, continuing at top."
 msgstr "Поиск достиг конца, продолжено с начала."
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:767
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:784
 msgid "Search hit top, continuing at bottom."
 msgstr "Поиск достиг начала, продолжено с конца."
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:784
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:801
 msgid "No matches found"
 msgstr "Совпадений не обнаружено"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:787
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:804
 msgid "1 match"
 msgstr "одно совпадение"
 
-#: src/ui/wxWidgets/PasswordSafeSearch.cpp:792
+#: src/ui/wxWidgets/PasswordSafeSearch.cpp:809
 #, c-format
 msgid "%td/%zu matches"
 msgstr "совпадение %td из %zu"
@@ -4745,6 +4407,361 @@ msgstr "Описание:"
 #: src/ui/wxWidgets/PropertiesDlg.cpp:409
 msgid "The database description"
 msgstr "Описание контейнера"
+
+#: src/ui/wxWidgets/PWFiltersBoolDlg.cpp:71
+msgid "Display Filter Boolean Value"
+msgstr "Фильтр отображения — логическое значение"
+
+#: src/ui/wxWidgets/PWFiltersBoolDlg.cpp:219
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:271
+#: src/ui/wxWidgets/PWFiltersDCADlg.cpp:278
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:320
+#: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:266
+#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:204
+#: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:225
+#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:246
+#: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:227
+msgid "Rule"
+msgstr "Правило"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:83
+msgid "Display Filter Date Value"
+msgstr "Фильтр отображения — дата"
+
+# В диалоге при задании времени
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:278
+msgid "Absolute"
+msgstr "Абсолютное"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:285
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:305
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:338 src/core/core_st.cpp:45
+msgid "and"
+msgstr "и"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:292
+msgid ""
+"Relative dates are in days relative to today e.g. '-1' is yesterday and '1' "
+"is tomorrow"
+msgstr ""
+"Относительные даты задаются в днях относительно текущего дня, например: «-1»"
+" - вчера, «1» — завтра"
+
+# При задании даты
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:296 src/core/core_st.cpp:306
+msgid "Relative"
+msgstr "Относительное"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:313
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:290
+#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:175
+#, c-format
+msgid "Interval [%d to %d]"
+msgstr "интервал [от %d до %d]"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:544
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:550
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:568
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:575
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:583
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:510
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:517
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:523
+msgid "Correct numeric values."
+msgstr "Укажите корректное числовое значение"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:544
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:504
+msgid "Second number must be greater than first"
+msgstr "Второе число должно быть больше первого"
+
+# Shown as-is when the user enters a value that's too large for X in "between
+# X and Y" while defining a filter.
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:550
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:510
+msgid "Maximum value for first number and 'Between' rule"
+msgstr "Максимальное значение для первого числа и правила «между»"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:558
+msgid "Please correct date values."
+msgstr "Укажите корректную дату"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:558
+msgid "Second date must be later than first"
+msgstr "Вторая дата должны быть позднее первой"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:568
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:517
+msgid "Number is set to the minimum value. 'Less than' is not allowed."
+msgstr ""
+"Установлено минимальное значение. Отношение «меньше чем» не разрешено."
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:575
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:523
+msgid "Number is set to the maximum value. 'Greater than' is not allowed."
+msgstr ""
+"Установлено максимальное значение. Отношение «больше чем» не разрешено."
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:583
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:593
+msgid "A future date is not valid for this field"
+msgstr "В данное поле нельзя вводить даты из будущего"
+
+#: src/ui/wxWidgets/PWFiltersDateDlg.cpp:593
+msgid "Correct date values."
+msgstr "Укажите корректную дату"
+
+#: src/ui/wxWidgets/PWFiltersDCADlg.cpp:86
+msgid "Display Filter DCA Value"
+msgstr "Фильтр отображения — действие по двойному щелчку"
+
+#: src/ui/wxWidgets/PWFiltersDCADlg.cpp:284 src/core/core_st.cpp:157
+msgid "DCA"
+msgstr "Действие по двойному щелчку"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:90
+msgid "Entry size"
+msgstr "Размер элемента"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:91
+msgid "Entry type"
+msgstr "Тип элемента"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:92
+msgid "Entry status"
+msgstr "Статус элемента"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:93
+msgid "Unknown fields"
+msgstr "Неопознанные поля"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:94
+msgid "Password Length"
+msgstr "Длина пароля"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:95
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:102
+msgid "Field present"
+msgstr "Поле присутствует"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:96
+msgid "Field active"
+msgstr "Поле активно"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:97
+msgid "Number stored"
+msgstr "Сохранено значений"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:98
+msgid "Maximal Number stored"
+msgstr "Максимальное кол-во сохранённых"
+
+# условие фильтра
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:99
+msgid "Change Date"
+msgstr "Дата изменения"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:100
+msgid "Previous Passwords"
+msgstr "Предыдущие пароли"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:103 src/core/core_st.cpp:296
+msgid "Password length"
+msgstr "Длина пароля"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:104
+msgid "Minimum lowercase characters"
+msgstr "Минимально кол-во строчных букв"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:105
+msgid "Minimum uppercase characters"
+msgstr "Минимальное кол-во прописных букв"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:106
+msgid "Minimum digits"
+msgstr "Минимальное кол-во цифр"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:107
+msgid "Minimum symbols"
+msgstr "Минимальное кол-во символов"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:108 src/core/core_st.cpp:294
+msgid "Easyvision characters"
+msgstr "Удобочитаемые символы"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:109 src/core/core_st.cpp:297
+msgid "Pronounceable passwords"
+msgstr "Произносимые пароли"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:110 src/core/core_st.cpp:295
+msgid "Hexadecimal characters"
+msgstr "Шестнадцатеричные цифры"
+
+# свойства вложения
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:114
+msgid "Date added"
+msgstr "Дата добавления"
+
+# mime-type вложения
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:115
+#: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:272
+msgid "Media Type"
+msgstr "Тип файла"
+
+# Свойства вложения
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:116
+msgid "File Name"
+msgstr "Имя файла"
+
+# Свойства вложения
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:117
+msgid "File Path"
+msgstr "Путь к файлу"
+
+# Свойства вложения
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:118
+msgid "File Creation Date"
+msgstr "Дата создания файла"
+
+# Свойства вложения
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:119
+msgid "File Last Modified Date"
+msgstr "Дата изменения файла"
+
+# Свойства вложения
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:120
+msgid "File Last Accessed date"
+msgstr "Дата последнего доступа к файлу"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:123
+msgid "Click here to pick a field"
+msgstr "Нажмите для выбора поля"
+
+#: src/ui/wxWidgets/PWFiltersEditor.cpp:908
+#: src/ui/wxWidgets/PWFiltersTable.cpp:281
+#: src/ui/wxWidgets/PWFiltersTable.cpp:293
+#: src/ui/wxWidgets/PWFiltersTable.cpp:453 src/core/core_st.cpp:44
+msgid "And"
+msgstr "И"
+
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:93
+msgid "Display Filter Integer Value"
+msgstr "Фильтр отображения — целое число"
+
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:352
+msgid "Bytes"
+msgstr "Байт"
+
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:358
+msgid "KBytes"
+msgstr "Кб"
+
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:364
+msgid "MBytes"
+msgstr "Мб"
+
+#: src/ui/wxWidgets/PWFiltersIntegerDlg.cpp:504
+msgid "Please correct numeric values."
+msgstr "Укажите корректное числовое значение"
+
+#: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:79
+msgid "Display Filter Media Types Value"
+msgstr "Фильтр отображения — вложения"
+
+#: src/ui/wxWidgets/PWFiltersMediaDlg.cpp:280
+#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:218
+#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:260
+msgid "Case Sensitive"
+msgstr "С учётом регистра"
+
+#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:80
+msgid "Display Filter Password Value"
+msgstr "Фильтр отображения — пароль"
+
+#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:222
+msgid "expiry in day(s):"
+msgstr "истекает в течение дней:"
+
+#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:371
+msgid "Specify text."
+msgstr "Введите текст"
+
+#: src/ui/wxWidgets/PWFiltersPasswordDlg.cpp:371
+msgid "Missing text for the selected rule."
+msgstr "Отсутствует текст для выбранного правила"
+
+#: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:76
+msgid "Display Filter Entry Status Value"
+msgstr "Фильтр отображения — статус элемента"
+
+#: src/ui/wxWidgets/PWFiltersStatusDlg.cpp:231
+msgid "Status"
+msgstr "Статус"
+
+#: src/ui/wxWidgets/PWFiltersStringDlg.cpp:78
+msgid "Display Filter String Value"
+msgstr "Фильтр отображения — строковое значение"
+
+#: src/ui/wxWidgets/PWFiltersTable.cpp:118
+msgid "And/Or"
+msgstr "И / Или"
+
+#: src/ui/wxWidgets/PWFiltersTable.cpp:120
+msgid "Field"
+msgstr "Поле"
+
+#: src/ui/wxWidgets/PWFiltersTable.cpp:122
+msgid "Criteria"
+msgstr "Условие"
+
+#: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:78
+msgid "Display Filter Entry Type Value"
+msgstr "Фильтр отображения — тип элемента"
+
+#: src/ui/wxWidgets/PWFiltersTypeDlg.cpp:233
+msgid "Type"
+msgstr "Тип"
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:498
+msgid "Another instance of Password Safe is already running"
+msgstr "Запущен другой экземпляр Password Safe"
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:534 src/ui/wxWidgets/PWSafeApp.cpp:543
+msgid "Could not initialize help subsystem. Help will not be available."
+msgstr ""
+"Не удалось инициализировать справочную подсистему. Справка будет недоступна."
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:535 src/ui/wxWidgets/PWSafeApp.cpp:544
+msgid "Password Safe: Error initializing help"
+msgstr "Password Safe: Ошибка при инициализации справочной подсистемы"
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:536
+msgid "Don't show this warning again"
+msgstr "Больше не показывать это предупреждение"
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:611
+msgid "Unable to import \"autoload_filters.xml\""
+msgstr "Невозможно импортировать фильтры из «autoload_filters.xml»"
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:1034
+msgid "Missing help definition for page \""
+msgstr "Не найдена справка для вкладки \""
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:1035
+msgid "\" of \""
+msgstr "\" из \""
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:1040
+msgid "Missing help definition for window \""
+msgstr "Не найдена справка для окна \""
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:1050
+msgid "Please inform the developers."
+msgstr "Пожалуйста, сообщите об этом разработчикам."
+
+#: src/ui/wxWidgets/PWSafeApp.cpp:1051
+msgid "Help Undefined"
+msgstr "Справка отсутствует"
 
 #: src/ui/wxWidgets/QRCodeDlg.cpp:70
 msgid "Closing in "
@@ -4990,10 +5007,6 @@ msgstr "содержит"
 msgid "does not contain"
 msgstr "не содержит"
 
-#: src/ui/wxWidgets/SelectionCriteria.cpp:106
-msgid "All entries"
-msgstr "Все элементы"
-
 #: src/ui/wxWidgets/SelectionCriteria.cpp:108
 msgid "Entries whose "
 msgstr "Элементы, у которых "
@@ -5006,23 +5019,14 @@ msgstr "не "
 msgid "case-sensitive]"
 msgstr "регистро-зависимый]"
 
-#: src/ui/wxWidgets/SelectionCriteria.cpp:116
-msgid " were "
-msgstr " были "
-
-#: src/ui/wxWidgets/SelectionCriteria.cpp:116
+#: src/ui/wxWidgets/SelectionCriteria.cpp:119
 msgid " with corresponding entries from \""
 msgstr " с использованием значений из \""
 
-#: src/ui/wxWidgets/SelectionCriteria.cpp:124
+#: src/ui/wxWidgets/SelectionCriteria.cpp:126
 #, c-format
 msgid "\tAll fields in matching entries were %ls"
 msgstr "\tВсе поля соответствующих элементов были %ls"
-
-#: src/ui/wxWidgets/SelectionCriteria.cpp:128
-#, c-format
-msgid "\tThe following fields were %ls"
-msgstr "\tСледующие поля были %ls"
 
 #: src/ui/wxWidgets/SetDatabaseIdDlg.cpp:73
 msgid ""
@@ -5559,47 +5563,6 @@ msgstr "Выбор каталога для сохранения"
 msgid "Delete Report?"
 msgstr "Удалить отчёт?"
 
-#: src/ui/wxWidgets/YubiCfgDlg.cpp:157
-msgid "YubiKey Serial Number: "
-msgstr "Серийный номер YubiKey: "
-
-#: src/ui/wxWidgets/YubiCfgDlg.cpp:163
-msgid "YubiKey Secret Key (20 Byte Hex)"
-msgstr "Секретный ключ YubiKey (20 байт в шестн. формате)"
-
-#: src/ui/wxWidgets/YubiCfgDlg.cpp:177 src/ui/wxWidgets/YubiCfgDlg.cpp:312
-msgid "Hide"
-msgstr "Скрыть"
-
-#: src/ui/wxWidgets/YubiCfgDlg.cpp:183
-msgid "Set YubiKey"
-msgstr "Сохранить"
-
-# Показать ключ (пароль) YubiKey
-#: src/ui/wxWidgets/YubiCfgDlg.cpp:321
-msgid "Show"
-msgstr "Показать"
-
-#: src/ui/wxWidgets/YubiMixin.cpp:32
-msgid "Activate YubiKey"
-msgstr "Активируйте YubiKey"
-
-#: src/ui/wxWidgets/YubiMixin.cpp:33
-msgid "Touch YubiKey's button"
-msgstr "Нажмите кнопку на YubiKey"
-
-#: src/ui/wxWidgets/YubiMixin.cpp:194
-msgid "Timeout - please try again"
-msgstr "Время истекло. Попробуйте снова."
-
-#: src/ui/wxWidgets/YubiMixin.cpp:197
-msgid "Error: Bad response from YubiKey"
-msgstr "Ошибка: некорректный ответ от YubiKey"
-
-#: src/ui/wxWidgets/YubiMixin.cpp:202
-msgid "Error: Unconfigured YubiKey?"
-msgstr "Ошибка: YubiKey не настроен?"
-
 #: src/ui/wxWidgets/wxUtilities.cpp:208
 msgid "Use it anyway?"
 msgstr "Всё равно использовать его?"
@@ -5656,6 +5619,51 @@ msgid ""
 msgstr ""
 "Ошибка при загрузке данных изображения.\n"
 "Поэтому, картинка не может быть отображена."
+
+#: src/ui/wxWidgets/YubiCfgDlg.cpp:157
+msgid "YubiKey Serial Number: "
+msgstr "Серийный номер YubiKey: "
+
+#: src/ui/wxWidgets/YubiCfgDlg.cpp:163
+msgid "YubiKey Secret Key (20 Byte Hex)"
+msgstr "Секретный ключ YubiKey (20 байт в шестн. формате)"
+
+#: src/ui/wxWidgets/YubiCfgDlg.cpp:177 src/ui/wxWidgets/YubiCfgDlg.cpp:312
+msgid "Hide"
+msgstr "Скрыть"
+
+#: src/ui/wxWidgets/YubiCfgDlg.cpp:183
+msgid "Set YubiKey"
+msgstr "Сохранить"
+
+# Показать ключ (пароль) YubiKey
+#: src/ui/wxWidgets/YubiCfgDlg.cpp:321
+msgid "Show"
+msgstr "Показать"
+
+#: src/ui/wxWidgets/YubiMixin.cpp:201
+msgid "Activate YubiKey"
+msgstr "Активируйте YubiKey"
+
+#: src/ui/wxWidgets/YubiMixin.cpp:202
+msgid "Touch YubiKey's button"
+msgstr "Нажмите кнопку на YubiKey"
+
+#: src/ui/wxWidgets/YubiMixin.cpp:387 src/ui/wxWidgets/YubiMixin.cpp:430
+msgid "Error: Bad response from YubiKey"
+msgstr "Ошибка: некорректный ответ от YubiKey"
+
+#: src/ui/wxWidgets/YubiMixin.cpp:427
+msgid "Timeout - please try again"
+msgstr "Время истекло. Попробуйте снова."
+
+#: src/ui/wxWidgets/YubiMixin.cpp:436
+msgid "YubiKey busy - try again when flashing stops"
+msgstr "YubiKey занят. Попробуйте снова после того, как он перестанет мигать"
+
+#: src/ui/wxWidgets/YubiMixin.cpp:439
+msgid "Error: Unconfigured YubiKey?"
+msgstr "Ошибка: YubiKey не настроен?"
 
 # при проверке потерянных вложений
 #: src/core/core_st.cpp:27

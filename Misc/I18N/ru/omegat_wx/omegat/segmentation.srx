@@ -121,7 +121,7 @@
           <afterbreak>\s</afterbreak>
         </rule>
       </languagerule>
-      <languagerule languagerulename="По умолчанию">
+      <languagerule languagerulename="Default">
         <rule break="no">
           <beforebreak>\.\.\.</beforebreak>
           <afterbreak>\s+\P{Lu}</afterbreak>
@@ -135,13 +135,13 @@
           <afterbreak>\s</afterbreak>
         </rule>
       </languagerule>
-      <languagerule languagerulename="Сегментация текстовых файлов">
+      <languagerule languagerulename="Text">
         <rule break="yes">
           <beforebreak>\n</beforebreak>
           <afterbreak> +</afterbreak>
         </rule>
       </languagerule>
-      <languagerule languagerulename="Сегментация файлов HTML, XHTML, ODF и Infix">
+      <languagerule languagerulename="HTML">
         <rule break="yes">
           <beforebreak>&lt;br\d+/?></beforebreak>
           <afterbreak>.</afterbreak>
@@ -152,9 +152,9 @@
       <languagemap languagerulename="CustomEn" languagepattern="EN-.*"/>
       <languagemap languagerulename="English" languagepattern="EN.*"/>
       <languagemap languagerulename="Russian" languagepattern="RU.*"/>
-      <languagemap languagerulename="По умолчанию" languagepattern=".*"/>
-      <languagemap languagerulename="Сегментация текстовых файлов" languagepattern=".*"/>
-      <languagemap languagerulename="Сегментация файлов HTML, XHTML, ODF и Infix" languagepattern=".*"/>
+      <languagemap languagerulename="Default" languagepattern=".*"/>
+      <languagemap languagerulename="Text" languagepattern=".*"/>
+      <languagemap languagerulename="HTML" languagepattern=".*"/>
     </maprules>
   </body>
 </srx>

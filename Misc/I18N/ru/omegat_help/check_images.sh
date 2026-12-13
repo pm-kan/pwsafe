@@ -1,10 +1,10 @@
 #!/bin/sh
-REV=92bdf5ede0
+REV=9569283e79
 GIT_ROOT=`git rev-parse --show-toplevel`
 EXT1="jpg"
 EXT2="png"
 #check for updated files
-git diff --name-only $REV HEAD | grep -e "help/(default|default_wx)/html/images"
+git diff --name-only $REV HEAD | grep -e "help/\(default\|default_wx\)/html/images/"
 
 for SUFFIX in "" "_wx"; do
 	CDIR=$GIT_ROOT/help/pwsafeRU${SUFFIX}/html/images

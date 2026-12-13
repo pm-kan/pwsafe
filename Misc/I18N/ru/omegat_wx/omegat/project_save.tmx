@@ -6329,18 +6329,18 @@ Action:</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
-        <seg>Entries with an E&amp;xpiry Date</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T120119Z" creationid="pm_kan" creationdate="20200823T120119Z">
-        <seg>Элементы с заданной &amp;датой истечения пароля</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
         <seg>Entries with a password expiry</seg>
       </tuv>
       <tuv lang="ru-RU">
         <seg>Элементы с истекающим паролем</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Entries with an E&amp;xpiry Date</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20200823T120119Z" creationid="pm_kan" creationdate="20200823T120119Z">
+        <seg>Элементы с заданной &amp;датой истечения пароля</seg>
       </tuv>
     </tu>
     <tu>
@@ -11619,6 +11619,32 @@ Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20261129T125625Z" creationid="pm_kan" creationdate="20261129T125625Z">
+        <seg>Project-Id-Version: 
+Report-Msgid-Bugs-To: 
+POT-Creation-Date: 2026-11-29 15:39+0300
+PO-Revision-Date: 2026-11-28 22:00+0300
+Last-Translator:
+Language-Team:
+Language: ru
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Project-Id-Version: 
+Report-Msgid-Bugs-To: 
+POT-Creation-Date: 2026-12-13 17:32+0300
+PO-Revision-Date: 2026-11-28 22:00+0300
+Last-Translator:
+Language-Team:
+Language: ru
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T145605Z" creationid="pm_kan" creationdate="20261213T145605Z">
         <seg>Project-Id-Version: 
 Report-Msgid-Bugs-To: 
 POT-Creation-Date: 2026-11-29 15:39+0300
@@ -17241,6 +17267,14 @@ able to abort it mid-way.</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>YubiKey busy - try again when flashing stops</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T145559Z" creationid="pm_kan" creationdate="20261213T145559Z">
+        <seg>YubiKey занят. Попробуйте снова после того, как он перестанет мигать</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>YubiKey master password incorrect</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20240508T142526Z" creationid="pm_kan" creationdate="20240508T142526Z">
@@ -18352,6 +18386,16 @@ The following new %s %s merged into this database:</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20250823T210951Z">
         <seg>поиска</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <note>Все элементы были searched
+Следующие поля были searched</note>
+      <tuv lang="en-US">
+        <seg>searched</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T145200Z" creationid="pm_kan" creationdate="20261213T145200Z">
+        <seg>были использованы при поиске</seg>
       </tuv>
     </tu>
     <tu>

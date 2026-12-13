@@ -10507,6 +10507,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Entries with an Expiry Date</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T172857Z" creationid="pm_kan" creationdate="20170326T172857Z">
+        <seg>Элементы с заданной датой истечения пароля</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Entries with no history will save up to the above number of passwords.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20101104T182219Z">
@@ -10791,14 +10799,6 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110622T140323Z">
         <seg>Фильтр для истекающих паролей</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en-US">
-        <seg>Entries with an Expiry Date</seg>
-      </tuv>
-      <tuv lang="ru-RU" changeid="pm_kan" changedate="20170326T172857Z" creationid="pm_kan" creationdate="20170326T172857Z">
-        <seg>Элементы с заданной датой истечения пароля</seg>
       </tuv>
     </tu>
     <tu>
@@ -26911,6 +26911,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>To clear the search text, click on the magnifying glass icon with the "-" symbol.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151957Z" creationid="pm_kan" creationdate="20261213T151909Z">
+        <seg>Для очистки поля с искомым текстом щёлкните по значку с «лупа со знаком -». (При использовании «классических» значков отображается «ластик».)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>To close the Find toolbar, click on the 'x' to the left of the text.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T194108Z">
@@ -26971,6 +26979,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T145549Z" creationid="pm_kan" creationdate="20140113T145549Z">
         <seg>Создание резервной копии YubiKey</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>To create a report about your searching results, press the &lt;i0&gt; button.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151807Z" creationid="pm_kan" creationdate="20261213T151807Z">
+        <seg>Для создания отчёта о найденных элементах щёлкните по значку &lt;i0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -27183,6 +27199,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>To perform a more advanced search, such as restricting the search to a subset of entries, determine which fields to search, etc., click on the magnifying glass icon with the "+" symbol.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151938Z" creationid="pm_kan" creationdate="20261213T151738Z">
+        <seg>Если требуется указать дополнительные параметры поиска (ограничить подмножество элементов или выбрать отдельные поля элементов), щёлкните по значку «лупа со знаком +». (При использовании «классических» значков отображается «...».)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>To protect against an adversary surreptitiously adding this flag, &lt;b5&gt;Password Safe&lt;/b5&gt; displays a short notice when starting, informing you that the option has been set.</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20231022T141936Z" creationid="pm_kan" creationdate="20231022T141936Z">
@@ -27371,6 +27395,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20110215T195521Z">
         <seg>Для переключения между регистрозависимым и регистронезависимым поиском щёлкните по кнопке с надписью «AA». При переключении на регистрозависимый поиск надпись изменяется на «Aa». (При использовании «современных» значков на кнопке изображены буквы «TT».)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>To toggle between case-sensitive and case-insensitive search, press on the 'TT' button, which changes to 'Tt' when the search is case-sensitive.</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151531Z" creationid="pm_kan" creationdate="20261213T151531Z">
+        <seg>Для переключения между регистрозависимым и регистронезависимым поиском щёлкните по кнопке с надписью «TT». При переключении на регистрозависимый поиск надпись изменяется на «Tt». (При использовании «классических» значков на кнопке изображены буквы «AA».)</seg>
       </tuv>
     </tu>
     <tu>
@@ -32405,6 +32437,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="pm_kan" changedate="20140113T100903Z">
         <seg>images/find_report.jpg</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>images/find_report.png</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="pm_kan" changedate="20261213T151745Z" creationid="pm_kan" creationdate="20261213T151745Z">
+        <seg>images/find_report.png</seg>
       </tuv>
     </tu>
     <tu>
